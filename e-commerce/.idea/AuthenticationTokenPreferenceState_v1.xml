@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AuthenticationTokenPreferenceState">
+    <option name="authTokenMap">
+      <map>
+        <entry key="e-commerce" value="eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImlrNldybzd6RmpuWndjTUY0NDNBTndXNEI0QkhzTGNOdUFldzBKaTktMFUifQ.eyJ0eXBlIjoiYXQiLCJjbGllbnRJZCI6ImI5N2ZiZWY3LWNhZDktNGU1Ni05ODUwLTM5ZTg2YzhmZGY2MSIsInJlcXVlc3RlZENsaWVudElkIjoiYjk3ZmJlZjctY2FkOS00ZTU2LTk4NTAtMzllODZjOGZkZjYxIiwiaWRwIjoibXNmdCIsImlzcyI6Imh0dHBzOi8vc2xpbmdzaG90Lmxpb25pcy5haSIsInJvbGVzIjpbInVzZXIiXSwianRpIjoiTVRzandWQUZsUyIsIlVzZXJJbmZvIjp7ImlkIjoiMjY4MDFmODUtYzIyMC00NzliLTk2M2ItYjE4MTJkMWQ0N2FlIiwiZW1haWwiOiJhemFyZXphQHB1YmxpY2lzZ3JvdXBlLm5ldCIsImRpc3BsYXlOYW1lIjoiQXphbSBSZXphIn0sImFwcEtleSI6InNrXzc1NzM1MzIxMjRiYWYiLCJhcHBJZCI6IjFlMGFjN2YyLTQ2NjItNDIzZC04NjhmLWQ3OWI5OTQ1ZThjZCIsInNlcnZpY2VzIjpbImxsbSIsInN0YXRlIl0sImFwcE5hbWUiOiJQU1NsaW5nc2hvdCIsImluZHVzdHJ5IjoiNDUzZDlmYWUtZjYzYy00ZTk0LTgyMWUtMDcyZDQ3NDA4OTZhIiwiaWF0IjoxNzU2MTQ2NjE5LCJleHAiOjE3NTYxNTc0MTl9.i5-W3b5uIDCEUkx2699pQxWnPsXdhYMZj43nCCfvRdAcpPexmKDQ-SsiB56mUZv4DTE_i6OWRqgoifVbUg5NYQZKCpiKwsfgsXSM3qY4CLln0SctqovRurGxJ-RLzW38PGdWLIhAfE8DTNiZY3GNTXIUaOvgMK65-jlCKvZfC2S-e4iyRj4KHWXBOX3jbkTIFSFiGQZp5HUIXAVKWkGVh3K9YaoE1KPBfowsBFHn8zYWWdkZgHuPns1vwMl_AFPususGBuWhHEvifM-4ek7SS7TFX_Lye2pqGkiMoMK340yTcpRRDOfJtbt5-sYQ1gEJc1HNn7qz5fI7K1RMInG84Q" />
+      </map>
+    </option>
+    <option name="refreshTokenMap">
+      <map>
+        <entry key="e-commerce" value="eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImlrNldybzd6RmpuWndjTUY0NDNBTndXNEI0QkhzTGNOdUFldzBKaTktMFUifQ.eyJ0eXBlIjoicnQiLCJjbGllbnRJZCI6ImI5N2ZiZWY3LWNhZDktNGU1Ni05ODUwLTM5ZTg2YzhmZGY2MSIsInJlcXVlc3RlZENsaWVudElkIjoiYjk3ZmJlZjctY2FkOS00ZTU2LTk4NTAtMzllODZjOGZkZjYxIiwiaWRwIjoibXNmdCIsImlzcyI6Imh0dHBzOi8vc2xpbmdzaG90Lmxpb25pcy5haSIsInJvbGVzIjpbInVzZXIiXSwianRpIjoibmZQaTNCVTI4VCIsIlVzZXJJbmZvIjp7ImlkIjoiMjY4MDFmODUtYzIyMC00NzliLTk2M2ItYjE4MTJkMWQ0N2FlIiwiZW1haWwiOiJhemFyZXphQHB1YmxpY2lzZ3JvdXBlLm5ldCIsImRpc3BsYXlOYW1lIjoiQXphbSBSZXphIn0sImFwcEtleSI6InNrXzc1NzM1MzIxMjRiYWYiLCJhcHBJZCI6IjFlMGFjN2YyLTQ2NjItNDIzZC04NjhmLWQ3OWI5OTQ1ZThjZCIsInNlcnZpY2VzIjpbImxsbSIsInN0YXRlIl0sImFwcE5hbWUiOiJQU1NsaW5nc2hvdCIsImluZHVzdHJ5IjoiNDUzZDlmYWUtZjYzYy00ZTk0LTgyMWUtMDcyZDQ3NDA4OTZhIiwiaWF0IjoxNzU2MTQ2NjE5LCJleHAiOjE3NTYzMTk0MTl9.hJa1jF7AhY4qhBRYqbe3wy5fb6N2QRj-KRnvhwbAMw6OowyAuOaBZ1U_xS3q1UCYvZ0m4xs0c40n-WpFZArZ3_lRnAGjCIVmgZ21Q-uoRRdpC3iDsZ1DAujMUymDtQszsPSnYPZfJvWXfLuTwPui_zeNNpdRpSK7UzkTyjt8xf-9IAzhFo6Y3FRS5Ol62J89fqtxyjkfVE1BJZRAHLLcygoqxGEJqVAxCdU3rC8uo9NTVDZO2Nj4EJtITwTwYHbswyWfO76-cEgHSWVx1NYgYfi_un0hWq43CgQXLmkdghp2QNT99g8EUe69GglRdJ_9AwDLjVpczSrGu9YAmyJOzw" />
+      </map>
+    </option>
+    <option name="timeWhenAuthTokenWasLastUpdated">
+      <map>
+        <entry key="e-commerce" value="1756146618294" />
+      </map>
+    </option>
+    <option name="clientIdMap">
+      <map>
+        <entry key="e-commerce" value="b97fbef7-cad9-4e56-9850-39e86c8fdf61" />
+      </map>
+    </option>
+  </component>
+</project>
